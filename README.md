@@ -12,7 +12,7 @@
 
 ## About Me
 
-Software Engineering student in the 2nd year of the engineering cycle, with hands-on experience building full-stack applications, cloud-native backend systems, and AI-powered solutions through internships and real-world projects. Strong interest in software design, software architecture, and problem-solving.
+Software Engineering student in the 3rd year of the engineering cycle, with hands-on experience building full-stack applications, cloud-native backend systems, and AI-powered solutions through internships and real-world projects. Strong interest in software design, software architecture, and problem-solving.
 
 - Pursuing an **Engineering Degree in Software Engineering** and a **Research Master's Degree in Computer Science** (Sfax, Tunisia)
 - Focused on **software architecture**, **distributed systems**, and **applied machine learning**
